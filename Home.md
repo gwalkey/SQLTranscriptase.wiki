@@ -16,6 +16,8 @@ https://www.microsoft.com/en-us/download/details.aspx?id=29065
 
 **SQL SERVER 2014:**
 
+https://www.microsoft.com/en-us/download/details.aspx?id=42295
+
 **RSAT for Windows 7:**
 
 https://www.microsoft.com/en-us/download/details.aspx?id=7887
