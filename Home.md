@@ -14,7 +14,7 @@ Also, RSAT (AD) and Azure Powershell Modules.
 
 https://www.microsoft.com/en-us/download/details.aspx?id=29065
 
-**SQL SERVER 2014:**
+**SQL Server 2014:**
 
 https://www.microsoft.com/en-us/download/details.aspx?id=42295
 
@@ -33,4 +33,8 @@ https://www.microsoft.com/en-us/download/details.aspx?id=39296
 **RSAT for Windows 10**
 
 https://www.microsoft.com/en-us/download/details.aspx?id=45520
+
+**Azure Module for Powershell**
+
+https://azure.microsoft.com/en-us/documentation/articles/powershell-install-configure/?rnd=1
 
