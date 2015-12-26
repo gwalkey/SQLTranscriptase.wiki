@@ -1,14 +1,14 @@
 In general, you will need these downloads to make all this work:
 
-#From the SQL Server "Feature Pack" you will need to open the "Install instructions" section to grab the following files:#
+From the SQL Server "Feature Pack" you will need to open the "Install instructions" section to grab the following files:
 
-##Microsoft Windows PowerShell Extensions for Microsoft SQL Server 2012/2014##
+Microsoft Windows PowerShell Extensions for Microsoft SQL Server 2012/2014
 
-##Microsoft SQL Server 2012/2014 Shared Management Objects ##
+Microsoft SQL Server 2012/2014 Shared Management Objects
 
-##Microsoft System CLR Types for Microsoft SQL Server 2012/2014##
+Microsoft System CLR Types for Microsoft SQL Server 2012/2014
 
-##Also, RSAT (AD) and Azure Powershell Modules.##
+Also, RSAT (AD) and Azure Powershell Modules.
 
 **SQL Server 2012:**
 
