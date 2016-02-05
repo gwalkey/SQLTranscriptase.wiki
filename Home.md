@@ -8,6 +8,10 @@ From the SQL Server "Feature Pack" you will need to open the "Install instructio
 
 * Microsoft System CLR Types for Microsoft SQL Server 2012/2014
 
+OR I *believe* all these are installed with the Stand-Alone version of SQL Server Management Studio (SSMS):
+
+* https://msdn.microsoft.com/en-US/library/mt238290.aspx
+
 Also, RSAT (AD) and Azure Powershell Modules.
 
 **SQL Server 2012:**
