@@ -1,6 +1,6 @@
 In general, you will need these downloads to make all this work:
 
-From the SQL Server "Feature Pack" you will need to open the "Install instructions" section to grab the following files:
+From the SQL Server "Feature Pack" you will need to open the "Install instructions" section and grab the following files:
 
 * Microsoft Windows PowerShell Extensions for Microsoft SQL Server 2012/2014
 
