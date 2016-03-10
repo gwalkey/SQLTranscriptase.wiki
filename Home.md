@@ -2,11 +2,11 @@ In general, you will need these downloads to make all this work:
 
 From the SQL Server "Feature Pack" you will need to open the "Install instructions" section and grab the following files:
 
-* Microsoft Windows PowerShell Extensions for Microsoft SQL Server 2012/2014
+* Microsoft Windows PowerShell Extensions for Microsoft SQL Server 2012/2014/2016
 
-* Microsoft SQL Server 2012/2014 Shared Management Objects
+* Microsoft SQL Server 2012/2014/2016 Shared Management Objects
 
-* Microsoft System CLR Types for Microsoft SQL Server 2012/2014
+* Microsoft System CLR Types for Microsoft SQL Server 2012/2014/2016
 
 OR I *believe* all these are installed with the Stand-Alone version of SQL Server Management Studio (SSMS):
 
