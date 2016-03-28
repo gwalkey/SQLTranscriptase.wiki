@@ -4,9 +4,9 @@ From the SQL Server "Feature Pack" you will need to open the "Install instructio
 
 * Microsoft Windows PowerShell Tools
 
-* Microsoft SQL Server 2012/2014/2016 Shared Management Objects
+* Microsoft SQL Server Shared Management Objects
 
-* Microsoft System CLR Types for Microsoft SQL Server 2012/2014/2016
+* Microsoft System CLR Types
 
 OR I *believe* all these are installed with the Stand-Alone version of SQL Server Management Studio (SSMS):
 
