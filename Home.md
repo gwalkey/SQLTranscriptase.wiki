@@ -12,7 +12,7 @@ OR I *believe* all these are installed with the Stand-Alone version of SQL Serve
 
 * https://msdn.microsoft.com/en-US/library/mt238290.aspx
 
-Also, RSAT (AD) and Azure Powershell Modules.
+Also, get the RSAT (AD) Powershell Module.
 
 **SQL Server 2012:**
 
@@ -38,7 +38,4 @@ https://www.microsoft.com/en-us/download/details.aspx?id=39296
 
 https://www.microsoft.com/en-us/download/details.aspx?id=45520
 
-**Azure Module for Powershell**
-
-https://azure.microsoft.com/en-us/documentation/articles/powershell-install-configure/?rnd=1
 
