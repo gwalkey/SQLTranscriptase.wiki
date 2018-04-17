@@ -8,10 +8,6 @@ From the SQL Server "Feature Pack" you will need to open the "Install instructio
 
 * Microsoft System CLR Types
 
-OR I *believe* all these are installed with the Stand-Alone version of SQL Server Management Studio (SSMS):
-
-* https://msdn.microsoft.com/en-US/library/mt238290.aspx
-
 **SQL Server 2012:**
 
 https://www.microsoft.com/en-us/download/details.aspx?id=29065
@@ -20,6 +16,9 @@ https://www.microsoft.com/en-us/download/details.aspx?id=29065
 
 https://www.microsoft.com/en-us/download/details.aspx?id=42295
 
+OR I *believe* all these are installed with the Stand-Alone version of SQL Server Management Studio (SSMS):
+
+* https://msdn.microsoft.com/en-US/library/mt238290.aspx
 Also, get the RSAT (AD) Powershell Module.
 
 **RSAT for Windows 7:**
