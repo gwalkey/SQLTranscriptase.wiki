@@ -20,7 +20,7 @@ https://www.microsoft.com/en-us/download/details.aspx?id=42295
 
 https://www.microsoft.com/en-us/download/details.aspx?id=52676
 
-** SQL Server 2017 **
+**SQL Server 2017**
 
 https://www.microsoft.com/en-us/download/details.aspx?id=55992
 
