@@ -20,6 +20,11 @@ https://www.microsoft.com/en-us/download/details.aspx?id=42295
 
 https://www.microsoft.com/en-us/download/details.aspx?id=52676
 
+** SQL Server 2017 **
+
+https://www.microsoft.com/en-us/download/details.aspx?id=55992
+
+
 OR I *believe* all these are installed with the Stand-Alone version of SQL Server Management Studio (SSMS):
 
 * https://msdn.microsoft.com/en-US/library/mt238290.aspx
