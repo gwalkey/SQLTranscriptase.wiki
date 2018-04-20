@@ -1,4 +1,4 @@
-In general, you will need these downloads to make all this work:
+In general, you will need the downloads below to make all this work:
 
 From the SQL Server "Feature Pack" you will need to open the "Install instructions" section and grab the following files:
 
