@@ -30,7 +30,7 @@ https://www.microsoft.com/en-us/download/details.aspx?id=55992
 
 OR I *believe* all these are installed with the Stand-Alone version of SQL Server Management Studio (SSMS):
 
-* https://msdn.microsoft.com/en-US/library/mt238290.aspx
+* https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver15
 
 Also, get the RSAT (AD) Powershell Module.
 
