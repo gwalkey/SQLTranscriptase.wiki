@@ -1,7 +1,7 @@
 In general, you will need the downloads below to make all this work:
 
-For Dac Packages, you will need the Download-URL-always-Changing DacFX Framework, currently found here:
-https://www.microsoft.com/en-us/download/details.aspx?id=100297
+For Dac Packages, 
+https://docs.microsoft.com/en-us/sql/tools/sqlpackage-download?view=sql-server-ver15
 
 From the SQL Server "Feature Pack" you will need to open the "Install instructions" section and grab the following files:
 
