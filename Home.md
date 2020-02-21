@@ -28,7 +28,7 @@ https://www.microsoft.com/en-us/download/details.aspx?id=52676
 https://www.microsoft.com/en-us/download/details.aspx?id=55992
 
 
-OR I *believe* all these are installed with the Stand-Alone version of SQL Server Management Studio (SSMS):
+SSMS contains these DLLs as well:
 
 * https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver15
 
