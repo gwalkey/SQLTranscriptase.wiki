@@ -1,9 +1,9 @@
 In general, you will need the downloads below to make all this work:
 
 DacFx Framework:
-Download
+Download<br>
 https://docs.microsoft.com/en-us/sql/tools/sqlpackage-download?view=sql-server-ver15
-Changelog
+Changelog<br>
 https://docs.microsoft.com/en-us/sql/tools/release-notes-sqlpackage?view=sql-server-ver15
 
 SMO:
