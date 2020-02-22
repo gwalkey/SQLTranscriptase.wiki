@@ -6,25 +6,26 @@ https://docs.microsoft.com/en-us/sql/tools/sqlpackage-download?view=sql-server-v
 Changelog<br>
 https://docs.microsoft.com/en-us/sql/tools/release-notes-sqlpackage?view=sql-server-ver15<br>
 
-SMO:
+SMO:<br>
+MS has screwed this up by making it a NuGet package that sometimes works<br>
+But generally the latest from SQL 2019 or SSMS works fine
 
 
-Also, get the RSAT (AD) Powershell Module.
+If you are resolving Login Group Names you will need the RSAT (AD) Powershell Module.<br>
+Note these are for Windows Powershell 5.1<br>
+There is NO Active Directory module for Powershell 6/7<br>
+When it comes out, Powershell 6/7 will become useful
 
-**RSAT for Windows 7:**
-
+**RSAT for Windows 7:**<br>
 https://www.microsoft.com/en-us/download/details.aspx?id=7887
 
-**RSAT for Windows 8.0**
-
+**RSAT for Windows 8.0**<br>
 https://www.microsoft.com/en-us/download/details.aspx?id=28972
 
-**RSAT for Windows 8.1**
-
+**RSAT for Windows 8.1**<br>
 https://www.microsoft.com/en-us/download/details.aspx?id=39296
 
-**RSAT for Windows 10**
-
+**RSAT for Windows 10**<br>
 https://www.microsoft.com/en-us/download/details.aspx?id=45520
 
 
