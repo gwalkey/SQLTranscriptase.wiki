@@ -12,9 +12,9 @@ https://docs.microsoft.com/en-us/sql/tools/release-notes-sqlpackage?view=sql-ser
 MS has screwed this up by making it a NuGet package that sometimes works<br>
 But generally the latest from SQL 2019 or SSMS works fine
 
-
-If you are resolving Login Group Names you will need the RSAT (AD) Powershell Module.<br>
-Note these are for Windows Powershell 5.1<br>
+**Active Directory**<br>
+If want to resolve Login Group Members, you will need the RSAT (AD) Powershell Module.<br>
+Note RSAT only works in Windows Powershell 5.1<br>
 There is NO Active Directory module for Powershell 6/7<br>
 When it comes out, Powershell 6/7 will become useful
 
