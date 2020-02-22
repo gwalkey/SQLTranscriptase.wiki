@@ -1,4 +1,4 @@
-In general, you will need the downloads below to make all this work:
+Dependencies:
 
 DacFx Framework:<br>
 Download<br>
