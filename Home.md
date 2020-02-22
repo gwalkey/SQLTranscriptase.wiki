@@ -4,7 +4,7 @@ DacFx Framework:<br>
 Docs<br>
 https://docs.microsoft.com/en-us/sql/tools/sqlpackage-download?view=sql-server-ver15<br>
 Direct Download:<br>
-https://go.microsoft.com/fwlink/?linkid=2113703
+https://go.microsoft.com/fwlink/?linkid=2113703<br>
 Changelog<br>
 https://docs.microsoft.com/en-us/sql/tools/release-notes-sqlpackage?view=sql-server-ver15<br>
 
