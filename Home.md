@@ -1,6 +1,6 @@
 In general, you will need the downloads below to make all this work:
 
-DacFx Framework:
+DacFx Framework:<br>
 Download<br>
 https://docs.microsoft.com/en-us/sql/tools/sqlpackage-download?view=sql-server-ver15<br>
 Changelog<br>
