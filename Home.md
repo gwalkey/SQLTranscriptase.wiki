@@ -28,6 +28,9 @@ https://www.microsoft.com/en-us/download/details.aspx?id=28972
 https://www.microsoft.com/en-us/download/details.aspx?id=39296
 
 **RSAT for Windows 10**<br>
-https://www.microsoft.com/en-us/download/details.aspx?id=45520
+Windows 10 RSAT is more complicated:<br>
+There is a separate download for each Windows 10 Build<br>
+After Build (), RSAT is a "Feature On Demand" install<br>
+
 
 
