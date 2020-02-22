@@ -1,6 +1,6 @@
 Dependencies:
 
-DacFx Framework:<br>
+**DacFx Framework:**<br>
 Docs<br>
 https://docs.microsoft.com/en-us/sql/tools/sqlpackage-download?view=sql-server-ver15<br>
 Direct Download:<br>
@@ -8,7 +8,7 @@ https://go.microsoft.com/fwlink/?linkid=2113703<br>
 Changelog<br>
 https://docs.microsoft.com/en-us/sql/tools/release-notes-sqlpackage?view=sql-server-ver15<br>
 
-SMO:<br>
+**SMO:**<br>
 MS has screwed this up by making it a NuGet package that sometimes works<br>
 But generally the latest from SQL 2019 or SSMS works fine
 
