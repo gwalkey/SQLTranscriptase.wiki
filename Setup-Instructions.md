@@ -15,16 +15,17 @@ Changelog<br>
 https://docs.microsoft.com/en-us/sql/tools/release-notes-sqlpackage?view=sql-server-ver15<br>
 
 **SMO:**<br>
-MS has screwed this up by making it a NuGet package that sometimes works in Powershell<br>
+MS has changed the deployment of SQL SMO to a NuGet package<br>
 https://docs.microsoft.com/en-us/sql/relational-databases/server-management-objects-smo/installing-smo?view=sql-server-ver15<br>
-* In an elevated Powershell session:
+* In an elevated Powershell session
 * Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
-* Now you can load/reference them as they get installed into this folder:<br>
-C:\Program Files\PackageManagement\NuGet\Packages\<br>
-* The actual folder for the DLLs is:<br>
+* Load and Verify the DLL Version with 
+* Now you can Add-Type the assemblies from this folder for Windows Powershell 5.1:<br>
 C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.150.18208.0\lib\net45
+* You cant use the generic Add-Type -AssemblyName “Microsoft.SqlServer.Smo” anymore , because it will load an<br>
+older version, or a versaion from the GAC. NuGet doesn not install this into the GAC
 
-Or, if you install the latest SQL Developer or SSMS on your box, all works fine
+Or, you can install the latest SQL Developer or SSMS on your box, as SMO is included there as well
 
 **Active Directory**<br>
 If you want to resolve Login Group Members, you will need the RSAT (AD) Powershell Module.<br>
