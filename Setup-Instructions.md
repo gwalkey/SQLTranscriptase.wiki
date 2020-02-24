@@ -15,7 +15,8 @@ Changelog<br>
 https://docs.microsoft.com/en-us/sql/tools/release-notes-sqlpackage?view=sql-server-ver15<br>
 
 **SMO:**<br>
-MS has screwed this up by making it a NuGet package that sometimes works<br>
+MS has screwed this up by making it a NuGet package that sometimes works in Powershell<br>
+https://docs.microsoft.com/en-us/sql/relational-databases/server-management-objects-smo/installing-smo?view=sql-server-ver15<br>
 But generally, if you install the latest SQL Developer or SSMS on your box, all works fine
 
 **Active Directory**<br>
