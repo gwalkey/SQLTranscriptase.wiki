@@ -1,4 +1,4 @@
-Dependencies:
+<h3>Dependencies</h3>
 
 **DacFx Framework:**<br>
 Docs<br>
@@ -10,7 +10,7 @@ https://docs.microsoft.com/en-us/sql/tools/release-notes-sqlpackage?view=sql-ser
 
 **SMO:**<br>
 MS has screwed this up by making it a NuGet package that sometimes works<br>
-But generally the latest from SQL 2019 or SSMS works fine
+But generally, if you install the latest SQL Developer or SSMS on your box, all works fine
 
 **Active Directory**<br>
 If you want to resolve Login Group Members, you will need the RSAT (AD) Powershell Module.<br>
