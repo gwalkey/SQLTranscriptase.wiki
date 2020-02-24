@@ -18,8 +18,9 @@ https://docs.microsoft.com/en-us/sql/tools/release-notes-sqlpackage?view=sql-ser
 MS has screwed this up by making it a NuGet package that sometimes works in Powershell<br>
 https://docs.microsoft.com/en-us/sql/relational-databases/server-management-objects-smo/installing-smo?view=sql-server-ver15<br>
 * In an elevated Powershell session:
-* Install-Package Microsoft.SqlServer.SqlManagementObjects
-Now you can load/reference them as they get installed into this folder:<br>
+* Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
+* Now you can load/reference them as they get installed into this folder:<br>
+C:\Program Files\PackageManagement\NuGet\Packages\
 
 Or, if you install the latest SQL Developer or SSMS on your box, all works fine
 
