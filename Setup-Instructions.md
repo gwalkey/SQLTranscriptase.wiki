@@ -19,10 +19,9 @@ MS has changed the deployment of SQL SMO to a NuGet package<br>
 https://docs.microsoft.com/en-us/sql/relational-databases/server-management-objects-smo/installing-smo?view=sql-server-ver15<br>
 * In an elevated Powershell session
 * Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
-* Load and Verify the DLL Version with 
-* Now you can Add-Type the assemblies from this folder for Windows Powershell 5.1:<br>
-C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.150.18208.0\lib\net45
-* You cant use the generic Add-Type -AssemblyName “Microsoft.SqlServer.Smo” anymore , because it will load an<br>
+* Load and Verify the DLL Version with <br>
+**Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.150.18208.0\lib\net45\Microsoft.SqlServer.Smo.dll'**
+* You cant use the generic **Add-Type -AssemblyName “Microsoft.SqlServer.Smo”** anymore , because it will load an<br>
 older version, or a versaion from the GAC. NuGet doesn not install this into the GAC
 
 Or, you can install the latest SQL Developer or SSMS on your box, as SMO is included there as well
