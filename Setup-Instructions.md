@@ -21,8 +21,9 @@ https://docs.microsoft.com/en-us/sql/relational-databases/server-management-obje
 * Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
 * Load and Verify the DLL Version with <br>
 **Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.150.18208.0\lib\net45\Microsoft.SqlServer.Smo.dll'**
-* You cant use the generic **Add-Type -AssemblyName “Microsoft.SqlServer.Smo”** anymore , because it will load an<br>
-older version, or a versaion from the GAC. NuGet doesn not install this into the GAC
+* You cant use the generic **Add-Type -AssemblyName “Microsoft.SqlServer.Smo”** anymore , because it will load an
+older version of the DLLs, or a version from the GAC. 
+* NuGet does not install these into the GAC
 
 Or, you can install the latest SQL Developer or SSMS on your box, as SMO is included there as well
 
