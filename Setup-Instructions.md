@@ -21,7 +21,7 @@ https://docs.microsoft.com/en-us/sql/relational-databases/server-management-obje
 * Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
 * Now you can load/reference them as they get installed into this folder:<br>
 C:\Program Files\PackageManagement\NuGet\Packages\<br>
-* The actual folder for the DLLs is:
+* The actual folder for the DLLs is:<br>
 C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.150.18208.0\lib\net45
 
 Or, if you install the latest SQL Developer or SSMS on your box, all works fine
