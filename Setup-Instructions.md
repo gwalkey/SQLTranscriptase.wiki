@@ -1,3 +1,6 @@
+Unzip into a folder of your choice<br>
+Start a Powershell Console in that folder and run the master script '''00_RunAllScripts.ps1'''<br>
+
 <h3>Dependencies</h3>
 
 **DacFx Framework:**<br>
