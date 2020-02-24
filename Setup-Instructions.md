@@ -25,7 +25,7 @@ https://docs.microsoft.com/en-us/sql/relational-databases/server-management-obje
 older version of the DLLs, or a version from the GAC. 
 * NuGet does not install these into the GAC
 
-Or, you can install the latest SQL Developer or SSMS on your box, as SMO is included there as well
+Or, you can install the latest SQL Developer or SSMS on your box, as SMO is included these as well
 
 **Active Directory**<br>
 If you want to resolve Login Group Members, you will need the RSAT (AD) Powershell Module.<br>
