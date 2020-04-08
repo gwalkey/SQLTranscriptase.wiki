@@ -27,13 +27,11 @@ older version of the DLLs, or a version from the GAC.
 * Version 1.60 has a dependency on .NET 4.62 or .NET Standard 2.0, so you also need to install those runtimes first
 * See Nuget Versions with: Find-Package -Name "Microsoft.SqlServer.SqlManagementObjects" -AllVersions -Source "https://www.nuget.org/api/v2"
 * See your installed versions with: get-package | where-object {$_.name -match 'SqlManagementObjects'} |sort version | ogv
-Or, you can install the latest SQL Developer or SSMS on your box, as SMO is included these as well
 
 **Active Directory**<br>
-If you want to resolve Login Group Members, you will need the RSAT (AD) Powershell Module.<br>
+If you want to resolve AD Group Members, you will need the RSAT (AD) Powershell Module.<br>
 Note RSAT only works in Windows Powershell 5.1<br>
-There is NO Active Directory module for Powershell 6/7<br>
-When it comes out, Powershell 6/7 will become useful
+**RTM of Powershell 7 shims in this version, so Powershell 7 is now supported!**
 
 **RSAT for Windows 7:**<br>
 https://www.microsoft.com/en-us/download/details.aspx?id=7887
@@ -45,10 +43,10 @@ https://www.microsoft.com/en-us/download/details.aspx?id=28972
 https://www.microsoft.com/en-us/download/details.aspx?id=39296
 
 **RSAT for Windows 10**<br>
-Windows 10 RSAT is more complicated:<br>
+Installing Windows 10 RSAT is more complicated:<br>
 There is a separate download for each Windows 10 Build<br>
-After the October 2018 Build, RSAT is a "Feature On Demand" install<br>
-You will need to reinstall RSAT after a major Windows 10 Build upgrade! 
+After the October 2018 Build, RSAT became a "Feature On Demand"<br>
+Also, you will need to reinstall RSAT after a major Windows 10 Build upgrade!
 
 
 
