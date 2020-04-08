@@ -20,11 +20,13 @@ https://docs.microsoft.com/en-us/sql/relational-databases/server-management-obje
 * In an elevated Powershell session
 * Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
 * Load and Verify the DLL Version with <br>
-**Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.150.18208.0\lib\net45\Microsoft.SqlServer.Smo.dll'**
+**Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.160.2004021.0\lib\net462\Microsoft.SqlServer.Smo.dll'**
 * You cant use the generic **Add-Type -AssemblyName “Microsoft.SqlServer.Smo”** anymore , because it will load an
 older version of the DLLs, or a version from the GAC. 
 * NuGet does not install these into the GAC
-
+* Version 1.60 has a dependency on .NET 4.62 or .NET Standard 2.0, so you also need to install those first
+* See Nuget Versions with: Find-Package -Name "Microsoft.SqlServer.SqlManagementObjects" -AllVersions -Source "https://www.nuget.org/api/v2"
+* See your installed versions with: get-package | where-object {$_.name -match 'SqlManagementObjects'} |sort version | ogv
 Or, you can install the latest SQL Developer or SSMS on your box, as SMO is included these as well
 
 **Active Directory**<br>
