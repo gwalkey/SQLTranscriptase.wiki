@@ -5,48 +5,48 @@ Passing in optional SQL Server [instance], [username], [password] parameters<br>
 Each Script will create a sub-folder with the contents of the scripting action
 
 <h3>Dependencies</h3>
+Creating SQL Server Documentation using Powershell
 
-**DacFx Framework:**<br>
-Docs<br>
-https://docs.microsoft.com/en-us/sql/tools/sqlpackage-download?view=sql-server-ver15<br>
-Direct Download:<br>
-https://go.microsoft.com/fwlink/?linkid=2113703<br>
-Changelog<br>
-https://docs.microsoft.com/en-us/sql/tools/release-notes-sqlpackage?view=sql-server-ver15<br>
+Setup NuGet Package Provider
+1) Nuget
+In an Elevated Powershell session, type:
+Register-PackageSource -Name Nuget -Location "http://www.nuget.org/api/v2" –ProviderName Nuget -Trusted
+Install-PackageProvider NuGet
 
-**SMO:**<br>
-MS has changed the deployment of SQL SMO to a NuGet package<br>
-https://docs.microsoft.com/en-us/sql/relational-databases/server-management-objects-smo/installing-smo?view=sql-server-ver15<br>
-* In an elevated Powershell session
-* Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
-* Load and Verify the DLL Version with <br>
-**Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.160.2004021.0\lib\net462\Microsoft.SqlServer.Smo.dll'**
-* You cant use the generic **Add-Type -AssemblyName “Microsoft.SqlServer.Smo”** anymore , because it will load an
-older version of the DLLs, or a version from the GAC. 
-* NuGet does not install these into the GAC
-* Version 1.60 has a dependency on .NET 4.62 or .NET Standard 2.0, so you also need to install those runtimes first
-* See Nuget Versions with: Find-Package -Name "Microsoft.SqlServer.SqlManagementObjects" -AllVersions -Source "https://www.nuget.org/api/v2"
-* See your installed versions with: get-package | where-object {$_.name -match 'SqlManagementObjects'} |sort version | ogv
+1a) Install DacFx DLLs
+In an Elevated Powershell session, type:
+Install-Package Microsoft.SqlServer.DacFx.x64
 
-**Active Directory**<br>
-If you want to resolve AD Group Members, you will need the RSAT (AD) Powershell Module.<br>
-Note RSAT only works in Windows Powershell 5.1<br>
-**RTM of Powershell 7 shims in this version, so Powershell 7 is now supported!**
+1b) Install SMO Dlls
+In an Elevated Powershell session, type:
+Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
 
-**RSAT for Windows 7:**<br>
+Load and Verify the installed DLL Versions exist and can be loaded:
+Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.160.2004021.0\lib\net462\Microsoft.SqlServer.Smo.dll'
+Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.DacFx.x86.150.4573.2\lib\net46\Microsoft.SqlServer.Dac.dll'
+
+List Available Nuget Package Versions with: 
+Find-Package -Name "Microsoft.SqlServer.SqlManagementObjects" -Source "https://www.nuget.org/api/v2"
+Find-Package -Name "Microsoft.SqlServer.DacFx.x64" -Source "https://www.nuget.org/api/v2"
+
+See your installed versions with: 
+get-package | where-object {$_.name -match 'SqlManagementObjects'} |sort version
+get-package | where-object {$_.name -match 'DacFx'} |sort version
+
+Active Directory:
+If you want to resolve AD Group Members, you will need the RSAT (AD) Powershell Module.
+
+RSAT for Windows 7:
 https://www.microsoft.com/en-us/download/details.aspx?id=7887
 
-**RSAT for Windows 8.0**<br>
+RSAT for Windows 8.0
 https://www.microsoft.com/en-us/download/details.aspx?id=28972
 
-**RSAT for Windows 8.1**<br>
+RSAT for Windows 8.1
 https://www.microsoft.com/en-us/download/details.aspx?id=39296
 
-**RSAT for Windows 10**<br>
-Installing Windows 10 RSAT is more complicated:<br>
-There is a separate download for each Windows 10 Build<br>
-After the October 2018 Build, RSAT became a "Feature On Demand"<br>
+RSAT for Windows 10
+Installing Windows 10 RSAT is more complicated:
+There is a separate download for each Windows 10 Build
+After the October 2018 Build, RSAT became a "Feature On Demand"
 Also, you will need to reinstall RSAT after a major Windows 10 Build upgrade!
-
-
-
