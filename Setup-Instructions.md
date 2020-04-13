@@ -13,27 +13,34 @@ In an Elevated Powershell session, type:<br>
 <pre>
 Register-PackageSource -Name Nuget -Location "http://www.nuget.org/api/v2" –ProviderName Nuget -Trusted
 </pre>
-Install-PackageProvider NuGet
 
 2) Install DacFx DLLs<br>
 In an Elevated Powershell session, type:<br>
+<pre>
 Install-Package Microsoft.SqlServer.DacFx.x64
+</pre>
 
 3) Install SMO Dlls<br>
 In an Elevated Powershell session, type:<br>
+<pre>
 Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
+</pre>
 
-Load and Verify the installed DLL Versions exist and can be loaded:<br>
-Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.160.2004021.0\lib\net462\Microsoft.SqlServer.Smo.dll'
-Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.DacFx.x86.150.4573.2\lib\net46\Microsoft.SqlServer.Dac.dll'
+4) Load and Verify the installed DLL Versions exist and can be loaded Powershell:<br>
+<pre>Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.160.2004021.0\lib\net462\Microsoft.SqlServer.Smo.dll'
+Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.DacFx.x86.150.4573.2\lib\net46\Microsoft.SqlServer.Dac.dll'</pre>
 
 List Available Nuget Package Versions with:<br>
+<pre>
 Find-Package -Name "Microsoft.SqlServer.SqlManagementObjects" -Source "https://www.nuget.org/api/v2"
 Find-Package -Name "Microsoft.SqlServer.DacFx.x64" -Source "https://www.nuget.org/api/v2"
+</pre>
 
 See your installed versions with:<br>
+<pre>
 get-package | where-object {$_.name -match 'SqlManagementObjects'} |sort version
 get-package | where-object {$_.name -match 'DacFx'} |sort version
+</pre>
 
 Active Directory:<br>
 If you want to resolve AD Group Members, you will need the RSAT (AD) Powershell Module.
