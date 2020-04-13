@@ -8,45 +8,45 @@ Each Script will create a sub-folder with the contents of the scripting action
 Creating SQL Server Documentation using Powershell
 
 Setup NuGet Package Provider
-1) Nuget
-In an Elevated Powershell session, type:
+1) Nuget<br>
+In an Elevated Powershell session, type:<br>
 Register-PackageSource -Name Nuget -Location "http://www.nuget.org/api/v2" –ProviderName Nuget -Trusted
 Install-PackageProvider NuGet
 
-2) Install DacFx DLLs
-In an Elevated Powershell session, type:
+2) Install DacFx DLLs<br>
+In an Elevated Powershell session, type:<br>
 Install-Package Microsoft.SqlServer.DacFx.x64
 
-3) Install SMO Dlls
-In an Elevated Powershell session, type:
+3) Install SMO Dlls<br>
+In an Elevated Powershell session, type:<br>
 Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
 
-Load and Verify the installed DLL Versions exist and can be loaded:
+Load and Verify the installed DLL Versions exist and can be loaded:<br>
 Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.160.2004021.0\lib\net462\Microsoft.SqlServer.Smo.dll'
 Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.DacFx.x86.150.4573.2\lib\net46\Microsoft.SqlServer.Dac.dll'
 
-List Available Nuget Package Versions with: 
+List Available Nuget Package Versions with:<br>
 Find-Package -Name "Microsoft.SqlServer.SqlManagementObjects" -Source "https://www.nuget.org/api/v2"
 Find-Package -Name "Microsoft.SqlServer.DacFx.x64" -Source "https://www.nuget.org/api/v2"
 
-See your installed versions with: 
+See your installed versions with:<br>
 get-package | where-object {$_.name -match 'SqlManagementObjects'} |sort version
 get-package | where-object {$_.name -match 'DacFx'} |sort version
 
-Active Directory:
+Active Directory:<br>
 If you want to resolve AD Group Members, you will need the RSAT (AD) Powershell Module.
 
-RSAT for Windows 7:
+RSAT for Windows 7<br>
 https://www.microsoft.com/en-us/download/details.aspx?id=7887
 
-RSAT for Windows 8.0
+RSAT for Windows 8.0<br>
 https://www.microsoft.com/en-us/download/details.aspx?id=28972
 
-RSAT for Windows 8.1
+RSAT for Windows 8.1<br>
 https://www.microsoft.com/en-us/download/details.aspx?id=39296
 
-RSAT for Windows 10
-Installing Windows 10 RSAT is more complicated:
-There is a separate download for each Windows 10 Build
-After the October 2018 Build, RSAT became a "Feature On Demand"
+RSAT for Windows 10<br>
+Installing Windows 10 RSAT is more complicated:<br>
+There is a separate download for each Windows 10 Build<br>
+After the October 2018 Build, RSAT became a "Feature On Demand"<br>
 Also, you will need to reinstall RSAT after a major Windows 10 Build upgrade!
