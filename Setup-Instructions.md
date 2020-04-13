@@ -10,7 +10,9 @@ Creating SQL Server Documentation using Powershell
 Setup NuGet Package Provider
 1) Nuget<br>
 In an Elevated Powershell session, type:<br>
+<pre>
 Register-PackageSource -Name Nuget -Location "http://www.nuget.org/api/v2" –ProviderName Nuget -Trusted
+</pre>
 Install-PackageProvider NuGet
 
 2) Install DacFx DLLs<br>
