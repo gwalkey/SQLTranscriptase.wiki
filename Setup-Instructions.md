@@ -5,9 +5,9 @@ Passing in optional SQL Server [instance], [username], [password] parameters<br>
 Each Script will create a sub-folder with the contents of the scripting action
 
 <h3>Dependencies</h3>
-Creating SQL Server Documentation using Powershell
+SMO and DacFX
 
-Setup NuGet Package Provider
+First, you need to Setup the NuGet Package Provider
 1) Nuget<br>
 In an Elevated Powershell session, type:<br>
 <pre>
