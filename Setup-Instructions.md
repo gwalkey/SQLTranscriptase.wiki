@@ -13,11 +13,11 @@ In an Elevated Powershell session, type:
 Register-PackageSource -Name Nuget -Location "http://www.nuget.org/api/v2" –ProviderName Nuget -Trusted
 Install-PackageProvider NuGet
 
-1a) Install DacFx DLLs
+2) Install DacFx DLLs
 In an Elevated Powershell session, type:
 Install-Package Microsoft.SqlServer.DacFx.x64
 
-1b) Install SMO Dlls
+3) Install SMO Dlls
 In an Elevated Powershell session, type:
 Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
 
