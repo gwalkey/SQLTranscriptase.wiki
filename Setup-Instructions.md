@@ -6,7 +6,10 @@ Each Script will create a sub-folder with the contents of the scripting action
 
 <h3>Dependencies</h3>
 SMO and DacFX
+Run the Powershell script **Install-NuGet_Dependencies.ps1** in a elevated Powershell Console
 
+OR
+Manual install<br>
 First, you need to Setup the NuGet Package Provider
 1) Nuget<br>
 In an Elevated Powershell session, type:<br>
