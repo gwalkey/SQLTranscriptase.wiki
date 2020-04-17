@@ -33,7 +33,7 @@ Find-Package -Name "Microsoft.SqlServer.SqlManagementObjects" -Source "https://w
 Find-Package -Name "Microsoft.SqlServer.DacFx.x64" -Source "https://www.nuget.org/api/v2"
 </pre>
 
-List your installed versions:<br>
+List your installed Package Versions:<br>
 <pre>
 get-package | where-object {$_.name -match 'SqlManagementObjects'} |sort version
 get-package | where-object {$_.name -match 'DacFx'} |sort version
