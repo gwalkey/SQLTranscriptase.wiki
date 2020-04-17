@@ -27,13 +27,13 @@ Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies  -Sou
 <pre>Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.SqlManagementObjects.160.2004021.0\lib\net462\Microsoft.SqlServer.Smo.dll'
 Add-Type -Path 'C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.DacFx.x86.150.4573.2\lib\net46\Microsoft.SqlServer.Dac.dll'</pre>
 
-List Available Nuget Package Versions with:<br>
+List Latest Nuget Package Versions:<br>
 <pre>
 Find-Package -Name "Microsoft.SqlServer.SqlManagementObjects" -Source "https://www.nuget.org/api/v2"
 Find-Package -Name "Microsoft.SqlServer.DacFx.x64" -Source "https://www.nuget.org/api/v2"
 </pre>
 
-See your installed versions with:<br>
+List your installed versions:<br>
 <pre>
 get-package | where-object {$_.name -match 'SqlManagementObjects'} |sort version
 get-package | where-object {$_.name -match 'DacFx'} |sort version
