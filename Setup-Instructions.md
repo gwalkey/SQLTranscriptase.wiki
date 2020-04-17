@@ -14,13 +14,13 @@ Register-PackageSource -Name Nuget -Location "http://www.nuget.org/api/v2" –Pr
 2) Install DacFx DLLs<br>
 In an Elevated Powershell session, type:<br>
 <pre>
-Install-Package Microsoft.SqlServer.DacFx.x64
+Install-Package Microsoft.SqlServer.DacFx.x64 -Source 'NuGet'
 </pre>
 
 3) Install SMO Dlls<br>
 In an Elevated Powershell session, type:<br>
 <pre>
-Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies
+Install-Package Microsoft.SqlServer.SqlManagementObjects -skipdependencies  -Source 'NuGet'
 </pre>
 
 4) Load and Verify the installed DLL Versions exist and can be loaded Powershell:<br>
