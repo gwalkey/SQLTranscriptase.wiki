@@ -5,8 +5,8 @@ Passing in optional SQL Server [instance], [username], [password] parameters<br>
 Each Script will create a sub-folder with the contents of the scripting action
 
 <h3>Dependencies</h3>
-SMO and DacFX
-Run the Powershell script **Install-NuGet_Dependencies.ps1** in a elevated Powershell Console
+SMO and DacFX<br>
+Run the Powershell script **Install-NuGet_Dependencies.ps1** in a elevated Powershell Console<br>
 
 OR
 Manual install<br>
