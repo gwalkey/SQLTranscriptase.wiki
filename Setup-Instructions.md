@@ -10,7 +10,7 @@ Run the Powershell script [Install-NuGet_Dependencies.ps1] in a elevated Powersh
 <br>
 OR<br>
 Manual install<br>
-First, you need to Setup the NuGet Package Provider
+First, you need to Setup the NuGet Package Provider<br>
 1) Nuget<br>
 In an Elevated Powershell session, type:<br>
 <pre>
