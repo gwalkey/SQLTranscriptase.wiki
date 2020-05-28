@@ -42,7 +42,7 @@ get-package | where-object {$_.name -match 'DacFx'} |sort version
 <b>Active Directory</b>:<br>
 If you want to resolve AD Group Members, you will need the RSAT (AD) Powershell Module.
 
-<b>Analysis Services AMO<b>
+<b>Analysis Services AMO<b><br>
 https://docs.microsoft.com/en-us/azure/analysis-services/analysis-services-data-providers
 
 <b>RSAT</b>
