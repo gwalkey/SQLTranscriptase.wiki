@@ -1,5 +1,5 @@
 <h3>Dependencies</h3>
-SMO and DacFX<br>
+<b>SMO and DacFX</b><br>
 Run the Powershell script [Install-NuGet_Dependencies.ps1] in a elevated Powershell Console<br>
 <br>
 OR<br>
