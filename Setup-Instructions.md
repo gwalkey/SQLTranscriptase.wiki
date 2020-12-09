@@ -7,7 +7,7 @@ You need to download the latest SMO and DacFX DLLs form NuGet and place them in 
 (Preferrably an "\assemblies" folder beneath whatever folder you downloaded and run these from. AKA C:\dbscripts\assemblies.
 
 You will have to edit 21_Dac_Packages to point the Add-Type commands to point to your downloaded versions.
-
+<pre>
 $dacdll = "C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.DacFx.150.4897.1\lib\net46\Microsoft.SqlServer.Dac.dll"
 if((test-path -path $dacdll))
 {
@@ -17,7 +17,7 @@ if((test-path -path $dacdll))
     add-type -path "C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.DacFx.150.4897.1\lib\net46\Microsoft.SqlServer.Types.dll"
     add-type -path "C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.DacFx.150.4897.1\lib\net46\Microsoft.SqlServer.Dac.dll"
 }
-
+</pre>
 
 <b>SMO and DacFX</b><br>
 Run the Powershell script [Install-NuGet_Dependencies.ps1] in a elevated Powershell Console<br>
