@@ -1,12 +1,14 @@
 <h3>Dependencies</h3>
 
-If you want to run the scripts:
+If you want to run the script:
 * 21_Dac_Packages.ps1
 
 You need to download the latest SMO and DacFX DLLs form NuGet and place them in a folder that the powershell script can find
 (Preferrably an "\assemblies" folder beneath whatever folder you downloaded and run these from. AKA C:\dbscripts\assemblies.
 
 You will have to edit 21_Dac_Packages to point the Add-Type commands to point to your downloaded versions.
+
+### **21_Dac_Packages.ps1**
 <pre>
 $dacdll = "C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.DacFx.150.4897.1\lib\net46\Microsoft.SqlServer.Dac.dll"
 if((test-path -path $dacdll))
