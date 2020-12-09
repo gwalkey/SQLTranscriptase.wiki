@@ -8,7 +8,7 @@ You need to download the latest SMO and DacFX DLLs form NuGet and place them in 
 
 You will have to edit 21_Dac_Packages to point the Add-Type commands to point to your downloaded versions.
 
-### **21_Dac_Packages.ps1**
+### **Edit 21_Dac_Packages.ps1**
 <pre>
 $dacdll = "C:\Program Files\PackageManagement\NuGet\Packages\Microsoft.SqlServer.DacFx.150.4897.1\lib\net46\Microsoft.SqlServer.Dac.dll"
 if((test-path -path $dacdll))
